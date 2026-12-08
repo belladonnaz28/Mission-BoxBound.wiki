@@ -1,7 +1,7 @@
 # Video demonstration
 [Video Demonstration](https://youtube.com/shorts/7FB1WzymV1E?feature=share)
 Picture of final screen after all levels are beat: 
-<img width="250" height="4032" alt="tempImageL73QcA" src="https://github.com/user-attachments/assets/1f1114d3-8015-4b46-a153-1d6b0e6161cc" />
+<img width="250" height="100" alt="tempImageL73QcA" src="https://github.com/user-attachments/assets/1f1114d3-8015-4b46-a153-1d6b0e6161cc" />
 
 # Results 
 Our design uses:<br>
