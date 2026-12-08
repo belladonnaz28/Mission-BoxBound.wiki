@@ -1,1 +1,1 @@
-Placeholder
+This project involved creating a Sokoban style game in Verilog HDL programmed onto a DE1-SoC FPGA and displayed through VGA. We implemented 5 levels of varying difficulty along with a start and win screen, all controllable from a keyboard. Although there are improvements we could have made, we were ultimately successful in creating the game we set out to make.
